@@ -1,0 +1,30 @@
+{
+  "name": "gitlog-cli",
+  "version": "0.1.0",
+  "description": "Your daily standup, written by git. Turn git history into beautiful, shareable summaries.",
+  "bin": {
+    "gitlog": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib/"
+  ],
+  "keywords": [
+    "git",
+    "standup",
+    "daily",
+    "cli",
+    "productivity",
+    "changelog"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CreativeCodingSolutions/gitlog"
+  },
+  "homepage": "https://github.com/CreativeCodingSolutions/gitlog",
+  "engines": {
+    "node": ">=16"
+  }
+}
